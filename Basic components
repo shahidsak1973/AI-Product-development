@@ -1,0 +1,232 @@
+Here are **clean, structured notes** based on your uploaded lecture PDF:
+
+---
+
+# 📘 AI Architecture / Tech Stack – Notes
+
+(From your lecture PDF )
+
+---
+
+## 🧱 1. Base System Components
+
+### 1️⃣ Version Control
+
+Used to manage code changes and collaboration.
+
+* GitHub
+* GitLab
+* Bitbucket
+
+👉 Ensures:
+
+* Code history tracking
+* Collaboration
+* CI/CD integration
+
+---
+
+### 2️⃣ Database Layer
+
+#### 🔹 SQL Databases
+
+* Supabase
+* Neon
+* RDS
+
+👉 Used for:
+
+* Structured data
+* Transactions
+
+#### 🔹 NoSQL Databases
+
+* MongoDB
+
+👉 Used for:
+
+* Flexible schema
+* High scalability
+
+#### 🔹 Vector Databases
+
+* Pinecone
+
+👉 Used for:
+
+* Embeddings (LLMs, semantic search, RAG systems)
+
+---
+
+### 3️⃣ Cache Layer
+
+* Redis
+
+👉 Purpose:
+
+* Faster data retrieval
+* Reduces database load
+* Improves performance
+
+---
+
+### 4️⃣ File Storage
+
+* AWS S3
+
+👉 Used for:
+
+* Storing files (images, videos, documents)
+* Scalable object storage
+
+---
+
+### 5️⃣ Notification System
+
+#### Types:
+
+* Email
+* SMS
+* WhatsApp
+* In-app notifications
+* Push notifications
+
+#### Tools:
+
+* SendGrid
+* Twilio
+* Firebase
+* FCM (Firebase Cloud Messaging)
+
+---
+
+### 6️⃣ Authentication Layer
+
+* JWT (JSON Web Tokens)
+* OAuth
+* Providers:
+
+  * Firebase Auth
+  * Supabase Auth
+  * Enterprise Auth systems
+
+👉 Handles:
+
+* User login/signup
+* Authorization
+
+---
+
+## 📊 7. Monitoring & Logging
+
+### Monitoring Tools:
+
+* Prometheus
+* Grafana
+* Datadog
+
+### Logging Tools:
+
+* ELK Stack
+
+  * Elasticsearch
+  * Logstash
+  * Kibana
+* Loki
+* CloudWatch
+
+👉 Purpose:
+
+* System health tracking
+* Debugging
+* Observability
+
+---
+
+## 🔐 8. Security Layer
+
+(Not deeply detailed in diagram but implied)
+
+👉 Includes:
+
+* API security
+* Encryption
+* IAM (Identity & Access Management)
+* Secrets management
+
+---
+
+## 🌐 9. CDN (Content Delivery Network)
+
+👉 Purpose:
+
+* Faster content delivery
+* Reduced latency
+* Edge caching
+
+---
+
+## ⚙️ 10. Environment Management
+
+👉 Handles:
+
+* Dev / Staging / Production environments
+* Config management
+* Deployment isolation
+
+---
+
+## 💳 11. Payment Gateways
+
+(Not specified but included as a component)
+
+👉 Examples (common industry):
+
+* Stripe
+* Razorpay
+* PayPal
+
+---
+
+# 🔄 12. Development Lifecycle (Bottom Flow in Page 2)
+
+### 📌 System Design Flow:
+
+1. BRD → (Business Requirement Document)
+2. PRD → (Product Requirement Document)
+3. HLD → (High Level Design)
+4. LLD → (Low Level Design)
+5. Sprint Planning
+6. Documentation
+7. Wireframes / Architecture
+
+---
+
+### 🚀 Development Flow:
+
+1. Code
+2. Test
+3. Fix
+4. Deploy
+
+---
+
+# 🧠 Key Takeaways
+
+* A production system is **not just backend + frontend**
+* It includes:
+
+  * Storage
+  * Security
+  * Monitoring
+  * Authentication
+  * Notifications
+* Vector DBs are critical for **AI/LLM applications**
+* Observability tools (Datadog, ELK) are **must-have in production**
+
+---
+
+If you want, I can:
+✅ Convert this into **interview-ready answers**
+✅ Map this to **Azure / AWS services (very useful for your role)**
+✅ Or turn it into a **real-world architecture diagram (like for RAG app / ML system)**
